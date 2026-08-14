@@ -1,0 +1,14 @@
+{
+  "name": "delivery-route-optimizer-backend",
+  "version": "1.0.0",
+  "description": "Express API serving the delivery graph and computing shortest paths with Dijkstra's algorithm.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
